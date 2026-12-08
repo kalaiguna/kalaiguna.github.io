@@ -493,7 +493,7 @@ button { cursor: pointer; border: none; background: none; }
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
-.project-card:last-child { grid-column: 1 / -1; }
+.project-card:nth-child(odd):last-child { grid-column: 1 / -1; }
 
 .project-card {
   background: var(--bg-card);
